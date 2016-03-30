@@ -16,15 +16,31 @@ This class has been designed to make the implementation of an Xbox controller in
 ***
 
 ### Constructors
-These initialize the class and can be used in the following example
+These initialize the class and can be used like in the couple following examples
 
-`XboxController driver = new XboxController(0);`
-
+```Java
+XboxController driver = new XboxController(0);
+XboxController operator = new XboxController(1, 0.25)
+XboxController operator2 = new XboxController(2, 0.25, 0.25)
+```
 The simplest is `XboxController(int port);` which initializes everything with the default values and only requires the controllers number starting with 0
  
 There are also `XboxController(int port, double deadZone)` and `XboxController(int port,double leftDeadZone, double rightDeadZone)` which in addition to the previous one enable you to set both dead zones
 
 ### Public Objects
+These are user usable objects
+<br/>Examples:
+```Java
+if (!driver.Buttons.B.Current) //Here the drivers B button is used to stop everithing
+{
+	drive.arcadeDrive(driver.LeftStick.Y, driver.LeftStick.X);
+	elevator.set(operator.Trigers.Combined);
+}
+else {
+	drive.stopMotors();
+	elevator.stopMotor();
+}
+```
 * public Axis **LeftStick**
 * public Axis **RightStick**
 * public triggers **Triggers**
@@ -34,6 +50,16 @@ There are also `XboxController(int port, double deadZone)` and `XboxController(i
 <br/>The Direction Pad
 
 ###  Public Methods
+These are used to make the class do something
+<br/>Example: 
+```Java
+if (operator.Triggers.Combined != 0){ //Physical feedback for the operator of the elevator
+	operator.vibrate(RumbleType.Combined, 1);
+}
+else{
+	operator.vibrate(RumbleType.Combined, 0);
+}
+```
 * **vibrate(RumbleType type,double value)**
 <br/>Sends values to the controllers rumble motors but only accepts values between 0 and 1
 <br/>Ex: `driver.vibrate(RumbleType.Left, 0.5);`
@@ -49,7 +75,8 @@ There are also `XboxController(int port, double deadZone)` and `XboxController(i
 <br/>**Needs to run once per run**
 <br/>refreshes the values in the entire class and applies dead zone correction onto both sticks
 
-### Classes
+### Sub Classes
+These are used to construct the Object 
 * **Axis**
 <br/>Contains:
  * public double **X**
@@ -92,6 +119,7 @@ There are also `XboxController(int port, double deadZone)` and `XboxController(i
 <br/>Use **Buttons** which is an instance of this class and do not touch ButtonRemap
 
 ### Containers
+Hold constants
 * **Sides**
 <br/>contains only the names **left** and **right**
 * **RumbleType**
