@@ -6,7 +6,7 @@
 * Java Development Tools
 * Robot Java Development
 
-[**Click here to Setup Java on your machine**](../wiki/Java-IDE-First-Steps)
+[**Click here to Setup Java on your machine**](Java-IDE-First-Steps)
 
 ### Importing this Project
 1. Open Eclipse
