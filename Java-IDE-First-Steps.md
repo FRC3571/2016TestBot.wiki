@@ -25,7 +25,7 @@
  <br/>If you get a security warning, just click OK
  <br/>__**Linux** skip to Step 20__
 15. Go to **Window** → **Preferences**
-16. In preferences expand **Java** and click on <b>Installed JREs**
+16. In preferences expand **Java** and click on **Installed JREs**
 17. Click **Add** → **Standard VM** → **Next**
 18. Click **Directory...** and find the directory of the JDK you just installed.<br/>
     **Ex:** In Windows I would go to **C:\Program Files\Java** and sellect **jdk1.8.0_101** 
