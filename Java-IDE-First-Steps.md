@@ -3,7 +3,7 @@
 ### How to get the Requirements:
 1. Go to **http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html**
 2. Download the correct jdk for your system
-3. Once installed go to **https://www.eclipse.org/downloads/**
+3. Once installed go to **https://www.eclipse.org/downloads/eclipse-packages/**
 4. Download **Eclipse IDE for C/C++ Developers**
 5. Unzip the downloaded file
 6. (This program does not install on your machine,
@@ -25,8 +25,8 @@
 17. In preferences expand **Java** and click on <b>Installed JREs**
 18. Click **Add** → **Standard VM** → **Next**
 19. Click **Directory...** and find the directory of the JDK you just installed<br/>
-    **Ex:** In Windows I would go to **C:\Program Files\Java** and sellect **jdk1.8.0_73** 
- <br/>Warning sellect your **JDK** folder not the JRE
+    **Ex:** In Windows I would go to **C:\Program Files\Java** and sellect **jdk1.8.0_101** 
+ <br/>**Warning** sellect your **JDK** folder not the JRE
 20. Then **select** the **jdk** you just added and click OK
 21. Finaly to generate the FRC Java library, create a **new frc project**
  1. Go to **File** → **New** → **Project**
