@@ -4,7 +4,7 @@
 1. Download and install the JDK
  - **Windows:** Go to **http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html**
      Download the correct jdk for your system
- - **Linux:** Open a terminal and type in `sudo apt-get install default-jdk default-jre`
+ - **Linux:** Open a terminal and type in `sudo apt-get install default-jdk`
 2. Once installed go to **https://www.eclipse.org/downloads/eclipse-packages/**
 3. Download **Eclipse IDE for C/C++ Developers**
 4. Unzip the downloaded file
