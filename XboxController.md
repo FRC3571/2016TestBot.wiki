@@ -28,17 +28,17 @@ XboxController driver = new XboxController(0);
 XboxController operator = new XboxController(1, 0.25)
 XboxController operator2 = new XboxController(2, 0.25, 0.25)
 ```
-`XboxController(int port);` \
+`XboxController(int port);`<br/>
 This is the simplest constructor which disables the deadzones and only requires the port number of the controller
 
-`XboxController(int port, double deadZone)` \
-`XboxController(int port, double leftDeadZone, double rightDeadZone)` \
+`XboxController(int port, double deadZone)` <br/>
+`XboxController(int port, double leftDeadZone, double rightDeadZone)` <br/>
 These are the same as the first one except these initializers also initialize the deadzones of both of the sticks on the controller
 
 ***
 
 ### Public Objects
-These are user usable objects \
+These are user usable objects <br/>
 Examples:
 ```Java
 if (!driver.Buttons.B.Current) //Here the drivers B button is used to stop everithing
@@ -54,15 +54,15 @@ else {
 * `public Axis LeftStick`
 * `public Axis RightStick`
 * `public triggers Triggers`
-* `public ButtonRemap Buttons` \
+* `public ButtonRemap Buttons` <br/>
 Container for the 10 buttons on the controller
-* `public POV DPad` \
+* `public POV DPad` <br/>
 The Direction Pad
 
 ***
 
 ###  Public Methods
-These are used to make the class do something \
+These are used to make the class do something <br/>
 Example: 
 ```Java
 if (operator.Triggers.Combined != 0){ //Physical feedback for the operator
@@ -72,23 +72,23 @@ else{
 	operator.vibrate(RumbleType.Combined, 0);
 }
 ```
-* `public void vibrate(RumbleType type,double value)` \
-Sends values to the controllers rumble motors but only accepts values between 0 and 1 \
+* `public void vibrate(RumbleType type,double value)` <br/>
+Sends values to the controllers rumble motors but only accepts values between 0 and 1 <br/>
 Ex: `driver.vibrate(RumbleType.Left, 0.5);`
-* `public double getRawAxis(int i)` \
+* `public double getRawAxis(int i)` <br/>
 returns the double value
-* `public double getMagnitude(StickSides stick)` \
+* `public double getMagnitude(StickSides stick)` <br/>
 Gets the magnitude of the Stick
-* `public void setDeadZones(double leftStick, double rightStick)` \
+* `public void setDeadZones(double leftStick, double rightStick)` <br/>
 Sets the deadzones of the sticks
-* `public boolean getRawButton(int i)` \
+* `public boolean getRawButton(int i)` <br/>
 Returns the boolean value of the button spesified
-* `public Button[] getButtonArray()` \
+* `public Button[] getButtonArray()` <br/>
 Returns the array of the first 10 buttons
-* `public int getButtonCount()` \
+* `public int getButtonCount()` <br/>
 Gets the total number of buttons that the controller has
-* `public void refresh()` \
-**Needs to run once per run** \
+* `public void refresh()` <br/>
+**Needs to run once per run** <br/>
 refreshes the values in the entire class and applies dead zone correction onto both sticks
 
 ***
@@ -98,7 +98,7 @@ These are used to construct the Object
 * **Axis** 
   * `public double X`
   * `public double Y`
-  * `double deadZone` \
+  * `double deadZone` <br/>
 The next are hidden
   * `void applyDeadzone()`
   * `void set()` 
@@ -107,8 +107,8 @@ The next are hidden
   * `public boolean last`
   * `public boolean changedDown`
   * `public boolean changedUp`
-  * `public void runCommand(Command command,CommandState state)` \
-  Sets up a command to run on a certain event) \
+  * `public void runCommand(Command command,CommandState state)` <br/>
+  Sets up a command to run on a certain event) <br/>
   **Ex:** `driver.Buttons.A.runCommand(command, CommandState.WhilePressed);`
 * **POV** 
   * `public boolean Up`
@@ -120,10 +120,10 @@ The next are hidden
   * `public double Right`
   * `public double Left`
   * `public double Combined`
-  * `public Axis getAxis(Sides x, Sides y)` \
+  * `public Axis getAxis(Sides x, Sides y)` <br/>
   This is used to remap the triggers to the Axis class
-* **ButtonRemap** \
-Used only to remap an array of buttons onto their respectable names \
+* **ButtonRemap** <br/>
+Used only to remap an array of buttons onto their respectable names <br/>
 Use **Buttons** which is an instance of this class and do not touch ButtonRemap
 
 ***
@@ -143,5 +143,5 @@ Hold constants
 * **StickSides**
   * Left
   * Right
-* **ButtonNumbers** \
+* **ButtonNumbers** <br/>
 Contains the **id number** for each of the buttons
