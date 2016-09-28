@@ -2,7 +2,7 @@
 
 ### Java Requirements:
 * Eclipse 4.4 or later (Currently Codename Luna, Mars, or Neon)
-* Eclipse IDE for C/C++ Developers
+* Eclipse IDE for Java Developers
 * Java Development Tools
 * Robot Java Development
 
