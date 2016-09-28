@@ -8,6 +8,8 @@
 
 [**Click here to Setup Java on your machine**](Java-IDE-First-Steps)
 
+***
+
 ### Importing this Project
 1. Open Eclipse
 2. Go to **File** → **Import** → **Git** → **Projects from Git** → **Clone URl**
