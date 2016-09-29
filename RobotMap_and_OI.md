@@ -5,8 +5,8 @@ These classes are used for code organization
 ***
 
 ### RobotMap
-This class contains 5 static sub classes. \
-Each of which contain the name of what is connected to it mapped to its port number
+This class contains 6 static sub classes. <br/>
+Each of which contain the name of what is connected to it and mapped to its port number
 
 ```java
 public static class PWM {}
@@ -14,9 +14,17 @@ public static class Digital {}
 public static class Relay {}
 public static class Solenoid {}
 public static class DriverUSB {}
+
+public static class DEFAULT {}
 ```
 
-Except for _DriverUSB_ they all represent sections on the RoboRIO.
+Except for _DriverUSB_ and _DEFAULT_ all of these represent sections on the RoboRIO.
+
+**DriverUSB** <br/>
+This contains all controllers connected to the driver station
+
+**DEFAULT** <br/>
+This contains default values for the bot
 
 ***
 
