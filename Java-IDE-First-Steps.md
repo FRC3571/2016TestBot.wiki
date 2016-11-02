@@ -24,7 +24,7 @@
 12. In preferences expand **Java** and click on **Installed JREs**
 13. Click **Add** → **Standard VM** → **Next**
 14. Click **Directory...** and find the directory of the JDK you just installed.<br/>
-    **Ex:** In Windows I would go to **C:\Program Files\Java** and sellect **jdk1.8.0_101** 
+    **Ex:** In Windows I would go to **C:\Program Files\Java** and sellect **jdk1.8.0_111** 
  <br/>**Warning** sellect your **JDK** folder not the JRE
 15. Then **select** the **jdk** you just added and click OK.
 16. Finaly to generate the FRC Java library, create a **new frc project**
