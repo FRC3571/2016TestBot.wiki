@@ -14,7 +14,7 @@
 1. Open Eclipse
 2. Go to **File** → **Import** → **Git** → **Projects from Git** → **Clone URl**
 3. Enter the Following
-URl: **https://github.com/FRC3571/2015TestBot.git**
+URl: **https://github.com/FRC3571/2016TestBot.git**
 (Do not touch the other fields)
 4. After you click next and finish the project will be automatically downloaded
 
