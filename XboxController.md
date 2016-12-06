@@ -135,7 +135,7 @@ Hold constants
   * Toggle
   * WhilePressed
   * WhileNotPressed
-  * Concel
+  * Cancel
 * **Sides** 
   * Left
   * Right
