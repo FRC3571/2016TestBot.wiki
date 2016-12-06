@@ -27,12 +27,14 @@ During a merge conflict, the conflicting files are automatically removed and wil
 
 1. Right click on the file or folder that you want to add
 2. Go to **Team** then click on **Add to Index**
+
 ***
 ### Pull
 Gets the changes for the current branch from GitHub
 
 1. Right click on you project 
 2. Go to **Team** then click on **Pull**
+
 ***
 ### Push
 Sends the changes to GitHub
@@ -44,6 +46,7 @@ If you get a **non-fast-forward** error
 1. Do a **Pull**
 2. If you get a merge conflict then resolve it
 3. Do a **Push**
+
 ***
 ### Commit
 Takes note of what changed
@@ -55,14 +58,17 @@ Takes note of what changed
     * Optionally enter a longer message bellow the short one
 5. Click **Commit**
     * Or click **Commit and push** to also push
+
 ***
 ### Checkout
 Switch to a branch, tag, or a certain commit
 #### Checkout Branch
+
 1. Right click on your project
 2. Go to **Team** → **Switch To** then click on the name of the branch you want to switch to
     * If the branch is not there then first do a fetch then go back to **Switch To** then **Other**
     * From there expand **Remote Tracking** then click on the name of the branch that you want to switch to
+
 #### Checkout Tag
 **Warning** checking out a tag will result in the project being switched to a detached state in which making changes will not work<br/>
 It is recommended to create a new branch if you are making changes or creating anything new
@@ -70,6 +76,7 @@ It is recommended to create a new branch if you are making changes or creating a
 1. Right click on your project
 2. Got to **Team** → **Switch To** then Click on **Other**
 3. Expand **Tags** then click on the tag that you want to switch to
+
 #### Checkout Commit
 **Warning** checking out a Commit will result in the project being switched to a detached state in which making changes will not work<br/>
 It is recommended to create a new branch if you are making changes or creating anything new
@@ -77,6 +84,7 @@ It is recommended to create a new branch if you are making changes or creating a
 1. Right Click on your project
 2. Go to **Team** then Click on **Show in History**
 3. Right Click on the commit that you want to switch to then Click **Checkout**
+
 ***
 ### Branch
 Creates a new space with the copy of the of the history from which it is branched from
@@ -85,6 +93,7 @@ Creates a new space with the copy of the of the history from which it is branche
 2. Right Click on you project
 3. Go to **Team** → **Switch To** then Click on **New Branch**
 4. Give it a name that describes what it is used for then Click Finish
+
 ***
 ### Merge
 Merges the history of a branch into another branch
@@ -92,6 +101,7 @@ Merges the history of a branch into another branch
 1. **Checkout** the Branch that you want to merge to
 2. Right Click on you project
 3. Go to **Team** and click on **Merge**
+
 ***
 ### Resolve a Merge Conflict
 Merge conflicts happens when changes from both paths overlap<br/>
@@ -122,6 +132,7 @@ In the code above I have decided to keep both pieces of code
 2. **Add** the resolved file
 3. **Commit**
 4. **Push**
+
 ***
 ### Setup a New Repository
 1. Go to the **Repositories** section of your Team or your own Profile
