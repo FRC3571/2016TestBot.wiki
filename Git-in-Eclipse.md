@@ -9,6 +9,7 @@ If you are **not familiar** with git, [**click here**](https://try.github.io/lev
 * [Merge](#merge)
 * [Resolve a Merge Conflict](#resolve-a-merge-conflict)
 * [Setup a new Repository](#setup-a-new-repository)
+
 ***
 ### Clone
 Creates a copy of the project on your system
