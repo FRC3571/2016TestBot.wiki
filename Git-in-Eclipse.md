@@ -129,6 +129,7 @@ public void randomFunc(){
 }
 ```
 In the code above I have decided to keep both pieces of code
+
 1. Resolve conflict
 2. **Add** the resolved file
 3. **Commit**
