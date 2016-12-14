@@ -15,7 +15,7 @@
 7. Go to **Help → Install New Software**
 8.  Click on **add** and enter:
     * Name: **FRC**
-    *Location: **http://first.wpi.edu/FRC/roborio/release/eclipse/**
+    * Location: **http://first.wpi.edu/FRC/roborio/release/eclipse/**
 9. Under **WPILib Robot Development** select **Robot Java Development**
 10. Click on **Next** → **Next** → **Accept** → **Finish** and allow it to install
     * If you get a security warning, just click OK
