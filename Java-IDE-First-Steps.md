@@ -19,8 +19,8 @@
     * Location: **http://first.wpi.edu/FRC/roborio/release/eclipse/**
 9. Under **WPILib Robot Development** select **Robot Java Development**
 10. Click on **Next** → **Next** → **Accept** → **Finish** and allow it to install
-    * If you get a security warning, just click OK
-* _**Linux** and **MacOS** skip to Step **16**_
+    * If you get a security warning, just click OK<br/>
+_**Linux** and **MacOS** skip to Step **16**_
 11. Go to **Window** → **Preferences**
 12. In preferences expand **Java** and click on **Installed JREs**
 13. Click **Add** → **Standard VM** → **Next**
