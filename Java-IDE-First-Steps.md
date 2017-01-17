@@ -20,32 +20,33 @@
 2. Once installed go to **https://www.eclipse.org/downloads/eclipse-packages/**
 3. Download **Eclipse IDE for Java Developers**
 4. Unzip the downloaded file
+    * This program does not install on your machine
+    * Place the entire unzipped folder where it is least likely to be deleted
 
 ***
 
 ## How to setup Eclipse:
-1. (This program does not install on your machine,
-    * Place the entire unzipped folder where it is least likely to be deleted)
-2. Run the file **Eclipse.exe**
+1. Run the file **Eclipse.exe**
     * **Eclipse.app** on MacOS
     * If you have installed the JDK and you are getting a JDK or JRE not found error, then restart your computer and run __Eclipse.exe__ again
-3. Go to **Help → Install New Software**
-4.  Click on **add** and enter:
+2. Go to **Help → Install New Software**
+3.  Click on **add** and enter:
     * Name: **FRC**
     * Location: **http://first.wpi.edu/FRC/roborio/release/eclipse/**
-5. Under **WPILib Robot Development** select **Robot Java Development**
-6. Click on **Next** → **Next** → **Accept** → **Finish** and allow it to install
+4. Under **WPILib Robot Development** select **Robot Java Development**
+5. Click on **Next** → **Next** → **Accept** → **Finish** and allow it to install
     * If you get a security warning, just click OK
-* _**Linux** and **MacOS** skip to Step **12**_
-7. Go to **Window** → **Preferences**
-8. In preferences expand **Java** and click on **Installed JREs**
-9. Click **Add** → **Standard VM** → **Next**
-10. Click **Directory...** and find the directory of the JDK you just installed.
+
+_**Linux** and **MacOS** skip to Step **11**_
+6. Go to **Window** → **Preferences**
+7. In preferences expand **Java** and click on **Installed JREs**
+8. Click **Add** → **Standard VM** → **Next**
+9. Click **Directory...** and find the directory of the JDK you just installed.
     * By Default the JDK is located in **C:\Program Files\Java** 
     * The directory name looks like this **jdk1.8.0_111** 
     * **Warning** select your **JDK** folder not the JRE
-11. Then **select** the **jdk** you just added and click OK.
-12. Finally to generate the FRC Java library, create a **new frc project**
+10. Then **select** the **jdk** you just added and click OK.
+11. Finally to generate the FRC Java library, create a **new frc project**
     1. Go to **File** → **New** → **Project**
     2. Go to **WPILib Robot Java Development** and click on **Robot Java Project**
     3. Enter in a random project name and click **Finish**
