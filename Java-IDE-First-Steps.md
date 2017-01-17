@@ -36,8 +36,7 @@
 4. Under **WPILib Robot Development** select **Robot Java Development**
 5. Click on **Next** → **Next** → **Accept** → **Finish** and allow it to install
     * If you get a security warning, just click OK
-
-_**Linux** and **MacOS** skip to Step **11**_
+<br/><br/>_**Linux** and **MacOS** skip to Step **11**_<br/><br/>
 6. Go to **Window** → **Preferences**
 7. In preferences expand **Java** and click on **Installed JREs**
 8. Click **Add** → **Standard VM** → **Next**
