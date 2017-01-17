@@ -3,7 +3,7 @@
 ## How to get Eclipse and Java
 ### Windows ([Using Chocolatey](https://chocolatey.org/))
 1. Open **Command Prompt as Admin**
-2. If you Do not have Chocolatey then install it by **pasting the script** bellow into the Prompt
+2. If you Do not have Chocolatey then install it by **pasting the following script** into the Prompt
     * `@powershell -NoProfile -ExecutionPolicy Bypass -Command "iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))" && SET "PATH=%PATH%;%ALLUSERSPROFILE%\chocolatey\bin"`
 3. **Type** the following into the Prompt 
     * `choco install eclipse`
