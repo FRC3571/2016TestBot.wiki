@@ -21,7 +21,9 @@ Creates a copy of the project on your system
 5. Enter the projects git URL into the URI then your git username and password into the fields bellow then click next
     * The username and password are optional if you will never send anything to the server
 6. Select the branches that you will be working with then click **Next** then **Finish**
+
 ***
+
 ### Add a file
 Files and folders are not automatically added to th git Repository<br/>
 During a merge conflict, the conflicting files are automatically removed and will need to be added manually after they have been fixed
@@ -30,6 +32,7 @@ During a merge conflict, the conflicting files are automatically removed and wil
 2. Go to **Team** then click on **Add to Index**
 
 ***
+
 ### Pull
 Gets the changes for the current branch from GitHub
 
@@ -37,6 +40,7 @@ Gets the changes for the current branch from GitHub
 2. Go to **Team** then click on **Pull**
 
 ***
+
 ### Push
 Sends the changes to GitHub
 
@@ -49,6 +53,7 @@ If you get a **non-fast-forward** error
 3. Do a **Push**
 
 ***
+
 ### Commit
 Takes note of what changed
 
@@ -61,6 +66,7 @@ Takes note of what changed
     * Or click **Commit and push** to also push
 
 ***
+
 ### Checkout
 Switch to a branch, tag, or a certain commit
 #### Checkout Branch
@@ -87,6 +93,7 @@ It is recommended to create a new branch if you are making changes or creating a
 3. Right Click on the commit that you want to switch to then Click **Checkout**
 
 ***
+
 ### Branch
 Creates a new space with the copy of the of the history from which it is branched from
 
@@ -96,6 +103,7 @@ Creates a new space with the copy of the of the history from which it is branche
 4. Give it a name that describes what it is used for then Click Finish
 
 ***
+
 ### Merge
 Merges the history of a branch into another branch
 
@@ -104,6 +112,7 @@ Merges the history of a branch into another branch
 3. Go to **Team** and click on **Merge**
 
 ***
+
 ### Resolve a Merge Conflict
 Merge conflicts happens when changes from both paths overlap<br/>
 This can happen when similar changes happen on a branch that has been separated or when two users make a change in the same part of a file simultaneusly
@@ -136,6 +145,7 @@ In the code above I have decided to keep both pieces of code
 4. **Push**
 
 ***
+
 ### Setup a New Repository
 1. Go to the **Repositories** section of your Team or your own Profile
 2. Click **New**
